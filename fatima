@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5ead8">
+<title>إلى فاطمة | 2027</title>
+<style>
+:root{--paper:#fffaf0;--ink:#46372f;--muted:#8b7668;--rose:#b76e79;--gold:#b28a50;--line:#eadbc4}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:#d8c6aa;background-image:radial-gradient(#b79e7c .7px,transparent .8px),linear-gradient(135deg,#e8dcc8,#cbb596);background-size:7px 7px,100% 100%}
+button,input{font:inherit}
+button{cursor:pointer}
+.hero{min-height:100svh;display:grid;place-items:center;padding:28px 16px;background:linear-gradient(135deg,#f5ead8dd,#e9d6c4dd)}
+.cover{width:min(680px,100%);padding:clamp(28px,6vw,58px);text-align:center;background:var(--paper);border:1px solid #dfcdb5;box-shadow:0 18px 55px #6f57401c;position:relative}
+.cover:before,.cover:after{content:"";position:absolute;inset:10px;border:1px solid #eadbc4;pointer-events:none}
+.cover:after{inset:16px;border-style:dashed;opacity:.65}
+.kicker{letter-spacing:.18em;color:var(--gold);font-size:.76rem}
+h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(2.7rem,10vw,5rem);margin:18px 0 4px;color:#795a4d}
+.name{font-family:Georgia,serif;font-style:italic;direction:ltr;font-size:clamp(2rem,7vw,3.3rem);color:var(--rose);margin:0 0 18px}
+.cover p{color:var(--muted);line-height:1.9}
+.primary,.secondary{border:0;padding:13px 22px;margin-top:18px;background:#9c6b64;color:white;box-shadow:0 5px 14px #9c6b6428}
+.secondary{background:#7c6b5d}
+main{width:min(900px,calc(100% - 28px));margin:30px auto 70px;display:none}
+.paper-card{background-color:#f0e2c8;background-image:radial-gradient(ellipse at 12% 18%,#b89b7130 0 1px,transparent 42%),radial-gradient(ellipse at 88% 76%,#9d79512b 0 1px,transparent 38%),repeating-linear-gradient(0deg,#6f563008 0 1px,transparent 1px 4px);border:1px solid #bda783;box-shadow:0 15px 38px #4d38251f,inset 0 0 38px #a7865428;padding:clamp(22px,5vw,42px);margin:22px 0;position:relative}
+.paper-card h2{font-family:Georgia,serif;font-size:1.8rem;font-weight:500;color:#895e5a;margin:0 0 18px}
+.rule{height:1px;background:var(--line);margin:18px 0}
+.memory-note{position:relative;margin:22px 0;padding:18px 18px 17px 20px;background:linear-gradient(90deg,#8e6e4920 1px,transparent 1px) 100% 0/28px 100%,repeating-linear-gradient(180deg,transparent 0 34px,#9d80501c 35px,#9d80501c 36px);border-right:3px solid #a77c5b;color:#49372b}
+.memory-note h3{font-family:Georgia,"Times New Roman",serif;font-size:1.22rem;font-weight:600;color:#795747;margin:9px 0}
+.memory-note p{font-family:Georgia,"Times New Roman",serif;font-size:1.03rem;line-height:2.05;margin:0;white-space:normal}
+.memory-no{font-size:.72rem;letter-spacing:.12em;color:#9a7854}
+.memory-ending{text-align:center;font-family:Georgia,"Times New Roman",serif;color:#805c4c;line-height:2;padding:20px 8px 4px;border-top:1px dashed #b99e7e}
+
+.letter{font-family:Georgia,'Times New Roman',serif;font-size:1.08rem;line-height:2.15;white-space:pre-line;min-height:170px;color:#49372b;text-shadow:0 .3px #6a4b35}
+.signature{direction:ltr;text-align:left;font-family:Georgia,serif;color:var(--rose);font-size:1.1rem;margin-top:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px}
+.polaroid{background:#fff;padding:10px 10px 30px;box-shadow:0 5px 15px #614c3520;transform:rotate(var(--tilt));}
+.polaroid img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#eee2d2;display:block}
+.polaroid p{text-align:center;color:#806e60;margin:10px 0 0;font-family:Georgia,serif}
+.upload{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px dashed #b99e7e;color:#775f4e;background:#fff9ef;margin:8px 0}
+input[type=file]{max-width:100%;font-size:.9rem}
+.player{display:flex;align-items:center;gap:15px;flex-wrap:wrap;background:#f6ecdf;padding:16px;border:1px solid var(--line)}
+.disc{width:64px;height:64px;border-radius:50%;background:repeating-radial-gradient(circle,#3f3835 0 3px,#272321 4px 7px);display:grid;place-items:center;animation:spin 7s linear infinite;animation-play-state:paused}
+.disc:after{content:"";width:16px;height:16px;border-radius:50%;background:#d5b27b;border:3px solid #f5ead8}
+@keyframes spin{to{transform:rotate(360deg)}}
+.controls{display:flex;gap:8px;align-items:center;flex:1;min-width:190px}
+.controls button{border:0;background:#9c6b64;color:white;padding:9px 14px}.youtube-link{display:inline-block;text-decoration:none;background:#9c6b64;color:#fff;padding:11px 15px;white-space:nowrap;box-shadow:0 4px 12px #9c6b6428}
+.small{color:var(--muted);font-size:.88rem;line-height:1.8}
+footer{text-align:center;color:#8a7767;padding:28px 12px}
+.show{display:block!important}
+.fade{animation:fade .9s ease both}@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#surprise{display:none;text-align:center;color:#9c6b64;font-family:Georgia,serif;font-size:1.5rem;padding:18px}
+@media(max-width:480px){.paper-card{padding:22px 18px}.letter{font-size:1rem}}
+</style>
+</head>
+<body>
+<section class="hero" id="welcome">
+  <div class="cover">
+    <div class="kicker">A LITTLE KEEPSAKE · 2027</div>
+    <h1>رسالة وذكرى</h1>
+    <div class="name">𝒇𝒂𝒕𝒊𝒎𝒂</div>
+    <p>رسالة من علي، وياها شوية سوالف ما تنعاد<br>حتى تبقى ذكرياتنه قريبة.</p>
+    <button class="primary" id="openBtn">افتحي رسالتكِ ✉</button>
+    <p class="small">اضغطي لفتح الهدية</p>
+  </div>
+</section>
+
+<main id="content">
+  <section class="paper-card fade">
+    <div class="kicker">DEAR FATIMA · 2027</div>
+    <h2>من علي الى فاطمة ☁🤍.</h2>
+    <div class="rule"></div>
+    <div class="letter" id="typed"></div>
+    
+  </section>
+
+  <section class="paper-card fade memories">
+    <div class="kicker">OUR LITTLE MOMENTS</div>
+    <h2>من سوالفنه الحلوة ☁</h2>
+    <p class="small">مو كل الذكريات لازم تكون بصورة… مرات كلمة بسيطة تبقى بالبال أكثر من ألف صورة.</p>
+    <article class="memory-note">
+      <span class="memory-no">01 · أول السوالف</span>
+      <h3>من كلمة «هلا» بدت السالفة</h3>
+      <p>أتذكر سوالف البداية، هلا وهلا بيك، وشلونك وشلونج… سوالف بسيطة، بس بيها ذاك الشعور الحلو من الواحد يلكه شخص يرتاح بالحچي وياه. ما جان الموضوع يحتاج شي كبير، مجرد سؤال صغير يفتح باب سوالف طويلة.</p>
+    </article>
+    <article class="memory-note">
+      <span class="memory-no">02 · سوالف ما تخلص</span>
+      <h3>كل واحد يحچي والوقت يركض</h3>
+      <p>أتذكر من نحچي عن يومنه، وعن الناس والمواقف اللي تصير ويانه، ومرات تصير لخبطة ونرجع نوضح شنو اللي صار. حتى السوالف العادية جان إلها طعم، لأن المهم مو شنو نحچي… المهم أكو أحد يسمع ويفهم.</p>
+    </article>
+    <article class="memory-note">
+      <span class="memory-no">03 · الستوري والتعليقات</span>
+      <h3>حتى الستوري إلها سالفة</h3>
+      <p>وأكو ذيج المرات من نرد على ستوري أو نسأل: «تعرفين منو هاي؟» وتبدي التعليقات والأسئلة. شغلات يمكن غيرنه يشوفها عادية، بس إحنا نعرف شكد وراها ضحكة وسالفة صغيرة تنحفظ بالذاكرة.</p>
+    </article>
+    <article class="memory-note">
+      <span class="memory-no">04 · ديري بالج على نفسج</span>
+      <h3>حتى من تتعبين، أسأل</h3>
+      <p>ما أنسى من حچيتي إن رجلج اليمين تشنجت وما تدرين شبيها. يمكن كانت سالفة عابرة، بس هاي التفاصيل تبقى؛ لأن من نهتم بشخص، حتى أبسط شي يصير وياه يخلينا نسأل عليه ونكله: الله يساعدج، ديري بالج على نفسج.</p>
+    </article>
+    <article class="memory-note">
+      <span class="memory-no">05 · الموبايل والبرمجة</span>
+      <h3>من سوالف التلفون وصلنه للبرمجة</h3>
+      <p>أتذكر سوالف التلفون القديم، من حچيتي إن هذا مال الوالد ومعتزة بيه، وأداؤه زين بس بطاريته قديمة. ومن هناك وصل الحچي للبرمجة، وگلتِ لي: «زين، إنت ذكي وشاطر، ليش متتعلم البرمجة؟» يمكن هذي من الكلمات اللي شجعتني أستمر وأتعلم بايثون وHTML، ولهذا هديتي إلها معنى خاص عندي.</p>
+    </article>
+    <article class="memory-note">
+      <span class="memory-no">06 · صباح بدون نت</span>
+      <h3>حتى انقطاع النت صار ذكرى</h3>
+      <p>وأتذكر ذاك الصبح من گلتي راح يمر يومج بدون نت، وحچيتي عن الأفلام والأغاني وشحن التلفون وترتيبه. سوالف يومية وبسيطة، بس من أرجع أشوفها أبتسم؛ لأن الذكريات الحلوة مو شرط تكون بمناسبة، مرات تكون بتفاصيل يوم عادي.</p>
+    </article>
+    <div class="memory-ending">هاي مو مجرد محادثات قديمة… هاي شوية من أيام حلوة عشناها، وأتمنى الجاي يكون أحلى 🤍</div>
+  </section>
+
+  <section class="paper-card fade">
+    <h2>أغنيتكِ المختارة 🎵</h2>
+    <p class="small">هذه الأغنية جزء من هديتكِ. اضغطي لفتحها مباشرةً على YouTube.</p>
+    <div class="player">
+      <div class="disc" style="animation-play-state:running"></div>
+      <div class="controls">
+        <div style="flex:1"><strong style="display:block;color:#76513f">أغنيتكِ الخاصة</strong><span class="small">استمعي إليها على YouTube</span></div>
+        <a class="youtube-link" href="https://youtu.be/cTXLxXj88kw" target="_blank" rel="noopener noreferrer">افتحي الأغنية ▶</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper-card fade" style="text-align:center">
+    <h2>أمنية لبداية عام جديد</h2>
+    <p class="letter" style="min-height:0">أتمنى أن يحمل لكِ عام 2027 أياماً هادئة، وضحكات صادقة، ونجاحات تفرح قلبكِ. وتبقى بيننا الذكريات الحلوة مهما تغيّرت الأيام. كل عام وأنتِ بخير يا فاطمة 🤍</p>
+    <button class="secondary" id="wishBtn">اكشفي المفاجأة ✨</button>
+    <div id="surprise">إلى سنة مليئة باللحظات الجميلة! ✨</div>
+  </section>
+  <footer>صُنعت خصيصاً لفاطمة · 2027</footer>
+</main>
+<script>
+const message = `من علي الى فاطمة ☁🤍.
+
+#محتوى الرسالة
+
+كلعام وانتِ بالف خير، يا احلى بشر بهلدنيا شفتةة، يا الطف كائن على وجهه الأرض، عشت وياج احلى 4 سنوات ماتعادل 1440 يوم من حياتي، حبيت اعايدج بطريقة تختلف عن البقية، وماوصلت لهاي النتيجة الأ بتشجيعج الي بتعلم لغه بايثون و html، وحبيت اجازيج بهاي الهدية البسيطة، راح تكون هذا الهدية دائميه، تفتح بكـل وقت، حبيت اشكركِ على كل يوم وكل دقيقة وكل ثانية جنتي واكفه وياي بيها باصعب ايامي انتِ انطيتيني دافع بلاشياء الفقدت شغفي بيها، وان شاء الله اشوفج افضل مهندسة نفط بهلكون، شكراً على اهتمامج بية، شكراً على كل لحظة جنتي بقربي، وان شاء الله اوفي بوعدي، وان شاء الله تتوفقين بحياتج، وان شاء الله نضل على علاقتنه للأبد، شكراً الج 🤍.`;
+document.getElementById('openBtn').addEventListener('click',()=>{
+ document.getElementById('welcome').style.display='none';
+ const main=document.getElementById('content');main.classList.add('show');
+ const target=document.getElementById('typed');let i=0;
+ const timer=setInterval(()=>{target.textContent=message.slice(0,++i);if(i>=message.length)clearInterval(timer)},24);
+});
+document.getElementById('wishBtn').addEventListener('click',()=>{document.getElementById('surprise').style.display='block'});
+</script>
+</body>
+</html>
